@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inbox | Admin | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a href="admin.html" class="logo">I-Raise mo Kay Pres</a>
+    <span class="tag dark">ADMIN</span>
+    <div class="nav-spacer"></div>
+    <div class="nav-actions">
+      <span class="who">President</span>
+      <button class="btn btn-outline" id="logoutBtn">Log out</button>
+    </div>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="layout layout-admin">
+
+    <aside class="sidebar-left" id="sidebar">
+      <nav>
+        <a href="admin.html" class="side-link">Dashboard</a>
+        <a href="admin-concerns.html" class="side-link">Concerns</a>
+        <a href="admin-students.html" class="side-link">Students</a>
+      </nav>
+      <nav class="drawer-auth">
+        <a href="#" class="side-link" id="logoutLink">Log out</a>
+      </nav>
+    </aside>
+
+    <main>
+      <h1 class="page-title">Inbox</h1>
+      <div class="card admin-chat">
+        <aside class="chat-list" id="chatList"></aside>
+        <section class="chat-main">
+          <div class="chat-head" id="chatHead"></div>
+          <div class="messages" id="messages"></div>
+          <form class="chat-form" id="chatForm">
+            <input id="chatInput" type="text" placeholder="Reply to the student" aria-label="Reply to the student" autocomplete="off">
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </section>
+      </div>
+    </main>
+
+  </div>
+
+  <nav class="bottom-nav" aria-label="Admin">
+    <a href="admin.html">Dashboard</a>
+    <a href="admin-concerns.html">Concerns</a>
+    <a href="admin-students.html">Students</a>
+  </nav>
+
+  <script src="admin-data.js"></script>
+  <script src="admin-inbox.js"></script>
+</body>
+</html>

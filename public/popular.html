@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Popular | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body data-page="popular">
+
+  <header class="navbar" id="navbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a href="index.html" class="logo">I-Raise mo Kay Pres</a>
+    <input id="searchInput" class="search" type="search" placeholder="Search concerns" aria-label="Search concerns">
+    <button class="icon-btn search-btn" id="searchBtn" aria-label="Search">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-outline">Log in</a>
+      <a href="signup.html" class="btn btn-primary">Sign up</a>
+    </div>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="layout">
+
+    <aside class="sidebar-left" id="sidebar">
+      <nav>
+        <a href="index.html" class="side-link">Home</a>
+        <a href="popular.html" class="side-link active">Popular</a>
+        <a href="explore.html" class="side-link">Explore</a>
+        <a href="announcements.html" class="side-link">Announcements</a>
+      </nav>
+      <h4>Communities</h4>
+      <nav>
+        <a href="community.html?c=Facilities" class="side-link" data-c="Facilities">c/Facilities</a>
+        <a href="community.html?c=Enrollment" class="side-link" data-c="Enrollment">c/Enrollment</a>
+        <a href="community.html?c=Scholarship" class="side-link" data-c="Scholarship">c/Scholarship</a>
+        <a href="community.html?c=Academics" class="side-link" data-c="Academics">c/Academics</a>
+      </nav>
+      <nav class="drawer-auth">
+        <a href="login.html" class="side-link">Log in</a>
+        <a href="signup.html" class="side-link">Sign up</a>
+      </nav>
+    </aside>
+
+    <main class="feed">
+      <div class="card page-head" id="pageHead">
+        <h1>Popular</h1>
+        <p>Concerns with the most agrees from students.</p>
+      </div>
+
+      <div id="feedArea">
+      <div class="card create-post" id="createPost">
+        <div class="avatar" aria-hidden="true"></div>
+        <input type="text" id="newTitle" placeholder="Create post" aria-label="Create post">
+        <button class="btn btn-primary" id="postBtn">Post</button>
+      </div>
+        <div id="postList"></div>
+        <p id="emptyMsg" class="empty" hidden>No concerns match your search.</p>
+      </div>
+    </main>
+
+    <aside class="sidebar-right">
+      <div class="card info">
+        <h3>How agree works</h3>
+        <p>Agree adds 1 to the score. Disagree takes 1 away. The concerns with the highest score rise to the top.</p>
+      </div>
+      <div class="card info">
+        <h3>Rules</h3>
+        <ol>
+          <li>Be respectful.</li>
+          <li>No spam.</li>
+          <li>Use a clear title.</li>
+        </ol>
+      </div>
+    </aside>
+
+  </div>
+
+  <nav class="bottom-nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="explore.html">Explore</a>
+    <button id="createNavBtn">Create</button>
+    <a href="login.html">Profile</a>
+  </nav>
+
+  <dialog id="gateDialog">
+    <h2>Log in to post</h2>
+    <p>You need an account to send a concern. Log in or sign up first.</p>
+    <div class="gate-buttons">
+      <a class="btn btn-primary" id="gateLogin" href="login.html">Log in</a>
+      <a class="btn btn-outline" href="signup.html">Sign up</a>
+    </div>
+    <button class="gate-close" id="gateClose">Not now</button>
+  </dialog>
+
+  <script src="site-data.js"></script>
+  <script src="nav.js"></script>
+  <script src="gate.js"></script>
+  <script src="feed.js"></script>
+</body>
+</html>

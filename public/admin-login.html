@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin log in | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <header class="auth-header">
+    <a href="admin-login.html" class="logo">I-Raise mo Kay Pres</a>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1>Admin log in</h1>
+      <p class="auth-sub">For the president and authorized staff only.</p>
+
+      <form id="authForm" novalidate>
+        <label for="id">Admin ID or email</label>
+        <input id="id" type="text" placeholder="Input" autocomplete="username">
+        <span class="error" data-for="id"></span>
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Input" autocomplete="current-password">
+        <span class="error" data-for="password"></span>
+
+        <label class="check"><input type="checkbox" id="showPass"> Show password</label>
+
+        <button type="submit" class="btn">Log in</button>
+        <p class="form-msg" id="formMsg" hidden></p>
+      </form>
+
+      <p class="auth-switch"><a href="index.html">Back to the student site</a></p>
+    </section>
+  </main>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>

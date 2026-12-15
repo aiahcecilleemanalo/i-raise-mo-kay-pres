@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Admin | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a href="admin.html" class="logo">I-Raise mo Kay Pres</a>
+    <span class="tag dark">ADMIN</span>
+    <div class="nav-spacer"></div>
+    <div class="nav-actions">
+      <span class="who">President</span>
+      <button class="btn btn-outline" id="logoutBtn">Log out</button>
+    </div>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="layout layout-admin">
+
+    <aside class="sidebar-left" id="sidebar">
+      <nav>
+        <a href="admin.html" class="side-link active">Dashboard</a>
+        <a href="admin-concerns.html" class="side-link">Concerns</a>
+        <a href="admin-students.html" class="side-link">Students</a>
+      </nav>
+      <nav class="drawer-auth">
+        <a href="#" class="side-link" id="logoutLink">Log out</a>
+      </nav>
+    </aside>
+
+    <main>
+      <h1 class="page-title">Dashboard</h1>
+
+      <div class="stat-grid" id="stats"></div>
+
+      <div class="grid-2">
+        <section class="card panel">
+          <h2>Concerns by category</h2>
+          <div id="bars"></div>
+        </section>
+        <section class="card panel">
+          <h2>Needs attention</h2>
+          <div id="attention"></div>
+        </section>
+      </div>
+
+      <section class="card panel">
+        <h2>Post an announcement</h2>
+        <form id="annForm" novalidate>
+          <input id="annTitle" class="a-input" type="text" placeholder="Title" aria-label="Announcement title">
+          <textarea id="annText" class="a-textarea" placeholder="Message for all students" aria-label="Announcement message"></textarea>
+          <span class="error" id="annError"></span>
+          <div class="form-actions"><button class="btn btn-primary" type="submit">Post announcement</button></div>
+        </form>
+        <div id="annList"></div>
+      </section>
+
+      <section class="card panel">
+        <h2>President powers</h2>
+        <ul class="powers">
+          <li>Change the status of any concern: Open, In review, or Resolved.</li>
+          <li>Post an official reply that students see on the concern.</li>
+          <li>Pin important concerns to the top of the feed.</li>
+          <li>Hide or delete concerns that break the rules.</li>
+          <li>Suspend or restore student accounts.</li>
+          <li>Post announcements for all students.</li>
+        </ul>
+      </section>
+    </main>
+
+  </div>
+
+  <nav class="bottom-nav" aria-label="Admin">
+    <a href="admin.html" class="active">Dashboard</a>
+    <a href="admin-concerns.html">Concerns</a>
+    <a href="admin-students.html">Students</a>
+  </nav>
+
+  <script src="admin-data.js"></script>
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>

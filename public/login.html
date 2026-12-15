@@ -1,0 +1,39 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <header class="auth-header">
+    <a href="index.html" class="logo">I-Raise mo Kay Pres</a>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1>Log in</h1>
+      <form id="authForm" data-form="login" novalidate>
+        <label for="id">Student number or email</label>
+        <input id="id" name="id" type="text" placeholder="e.g. 2025-00123 or name@email.com" autocomplete="username">
+        <span class="error" data-for="id"></span>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password">
+        <span class="error" data-for="password"></span>
+
+        <label class="check"><input type="checkbox" id="showPass"> Show password</label>
+
+        <button type="submit" class="btn">Log in</button>
+        <p class="form-msg" id="formMsg" hidden></p>
+      </form>
+
+      <p class="auth-switch">New here? <a href="signup.html">Sign up</a></p>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>

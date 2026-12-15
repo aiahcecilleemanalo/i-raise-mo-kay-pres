@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Concerns | Admin | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a href="admin.html" class="logo">I-Raise mo Kay Pres</a>
+    <span class="tag dark">ADMIN</span>
+    <div class="nav-spacer"></div>
+    <div class="nav-actions">
+      <span class="who">President</span>
+      <button class="btn btn-outline" id="logoutBtn">Log out</button>
+    </div>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <div class="layout layout-admin">
+
+    <aside class="sidebar-left" id="sidebar">
+      <nav>
+        <a href="admin.html" class="side-link">Dashboard</a>
+        <a href="admin-concerns.html" class="side-link active">Concerns</a>
+        <a href="admin-students.html" class="side-link">Students</a>
+      </nav>
+      <nav class="drawer-auth">
+        <a href="#" class="side-link" id="logoutLink">Log out</a>
+      </nav>
+    </aside>
+
+    <main>
+      <h1 class="page-title">Concerns</h1>
+
+      <div class="card toolbar">
+        <input id="fSearch" class="a-input" type="search" placeholder="Search by title, student, or number" aria-label="Search concerns">
+        <select id="fStatus" class="a-select" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option>Open</option>
+          <option>In review</option>
+          <option>Resolved</option>
+        </select>
+        <select id="fCat" class="a-select" aria-label="Filter by category">
+          <option value="">All categories</option>
+          <option>Facilities</option>
+          <option>Enrollment</option>
+          <option>Scholarship</option>
+          <option>Academics</option>
+        </select>
+        <select id="fVis" class="a-select" aria-label="Filter by visibility">
+          <option value="">Public and private</option>
+          <option value="public">Public</option>
+          <option value="private">Private</option>
+        </select>
+        <select id="fSort" class="a-select" aria-label="Sort">
+          <option value="top">Most agreed</option>
+          <option value="new">Newest</option>
+        </select>
+      </div>
+
+      <div id="concernList"></div>
+      <p id="emptyMsg" class="empty" hidden>No concerns match your filters.</p>
+    </main>
+
+  </div>
+
+  <dialog id="replyDialog">
+    <h2>Official reply</h2>
+    <p class="muted" id="replyTitle"></p>
+    <textarea id="replyText" class="a-textarea" placeholder="Write the reply students will see" aria-label="Official reply"></textarea>
+    <div class="form-actions">
+      <button class="btn btn-outline" id="replyCancel" type="button">Cancel</button>
+      <button class="btn btn-primary" id="replySave" type="button">Save reply</button>
+    </div>
+  </dialog>
+
+  <nav class="bottom-nav" aria-label="Admin">
+    <a href="admin.html">Dashboard</a>
+    <a href="admin-concerns.html" class="active">Concerns</a>
+    <a href="admin-students.html">Students</a>
+  </nav>
+
+  <script src="admin-data.js"></script>
+  <script src="admin-concerns.js"></script>
+</body>
+</html>

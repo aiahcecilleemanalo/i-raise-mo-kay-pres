@@ -1,0 +1,27 @@
+.muted { color: var(--muted); font-size: 13px; line-height: 1.4; }
+
+.page-head { padding: 16px; margin-bottom: 12px; }
+.page-head h1 { font-size: 20px; margin-bottom: 6px; color: var(--primary); }
+.page-head p { color: var(--muted); line-height: 1.5; }
+
+.rank { font-weight: 700; color: var(--primary); }
+
+.banner { overflow: hidden; margin-bottom: 12px; }
+.banner-top { height: 72px; background: linear-gradient(90deg, var(--blue), var(--yellow)); }
+.banner-body { display: flex; align-items: flex-start; gap: 12px; padding: 0 16px 16px; }
+.banner-body h1 { font-size: 20px; margin-bottom: 4px; color: var(--primary); }
+.banner-body > div:last-child { padding-top: 12px; }
+.avatar.big { width: 56px; height: 56px; margin-top: -28px; border: 3px solid var(--card); }
+
+.community-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.c-card { display: flex; flex-direction: column; gap: 10px; padding: 16px; }
+.c-top { display: flex; align-items: center; gap: 10px; }
+.c-top h2 { font-size: 17px; color: var(--primary); }
+.c-card p { line-height: 1.5; opacity: 0.85; }
+.c-meta { font-size: 12px; color: var(--muted); }
+.c-card .btn { align-self: flex-start; }
+
+@media (max-width: 700px) {
+  .community-grid { grid-template-columns: 1fr; }
+  .banner-body { padding: 0 12px 12px; }
+}

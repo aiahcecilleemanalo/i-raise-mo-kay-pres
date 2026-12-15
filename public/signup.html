@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up | I-Raise mo Kay Pres</title>
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+  <header class="auth-header">
+    <a href="index.html" class="logo">I-Raise mo Kay Pres</a>
+  </header>
+
+  <main class="auth-wrap">
+    <section class="auth-card">
+      <h1>Sign up</h1>
+      <p class="auth-sub">Only RTU Pasig students send concerns.</p>
+
+      <form id="authForm" data-form="signup" novalidate>
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Input" autocomplete="name">
+        <span class="error" data-for="name"></span>
+
+        <label for="studentNo">Student number</label>
+        <input id="studentNo" name="studentNo" type="text" placeholder="Input">
+        <span class="error" data-for="studentNo"></span>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="Input" autocomplete="email">
+        <span class="error" data-for="email"></span>
+
+        <label for="course">Course and year</label>
+        <input id="course" name="course" type="text" placeholder="Example: BSCS 1">
+        <span class="error" data-for="course"></span>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Input" autocomplete="new-password">
+        <span class="hint">Use at least 8 characters.</span>
+        <span class="error" data-for="password"></span>
+
+        <label for="confirm">Confirm password</label>
+        <input id="confirm" name="confirm" type="password" placeholder="Input" autocomplete="new-password">
+        <span class="error" data-for="confirm"></span>
+
+        <label class="check"><input type="checkbox" id="showPass"> Show password</label>
+        <label class="check"><input type="checkbox" id="agree" name="agree"> I follow the community rules</label>
+        <span class="error" data-for="agree"></span>
+
+        <button type="submit" class="btn">Create account</button>
+        <p class="form-msg" id="formMsg" hidden></p>
+      </form>
+
+      <p class="auth-switch">Have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+
+  <script src="auth.js"></script>
+</body>
+</html>
